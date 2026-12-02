@@ -1,4 +1,4 @@
-// Midnight Recipe Competition
+// u-carbon-forge-the-midnight-toast-recipe-contest-561c0226: writes one midnight toast recipe to entry.txt
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
